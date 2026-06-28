@@ -1,0 +1,10 @@
+// register
+// login
+const express=require("express")
+const router= express.Router()
+const authController=require("../controllers/auth.controller")
+
+router.post("/register",authController.userRegisterController)
+router.post("/login",authController.userLoginController)
+
+module.exports=router
